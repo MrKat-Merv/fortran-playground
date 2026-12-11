@@ -1,0 +1,13 @@
+! Default run: a 200x200 plate with cold (fixed) edges.
+! Any key you leave out keeps the default from src/config.f90.
+&heat
+  nx = 200
+  ny = 200
+  length = 1.0
+  alpha = 1.0e-4
+  dt = 0.0              ! 0 = choose the largest stable step automatically
+  steps = 4000
+  output_every = 100
+  boundary = 'fixed'
+  out_dir = 'out'
+/

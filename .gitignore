@@ -1,0 +1,26 @@
+# compiler output
+build/
+*.o
+*.mod
+*.smod
+*.a
+*.so
+a.out
+
+# simulator output
+out/
+out-*/
+*.ppm
+*.gif
+*.csv
+
+# scratch files from lesson 07
+lessons/build/
+
+# clones of other people's projects (read, don't commit)
+reading/src/
+
+# editor
+*.swp
+*~
+.netrwhist

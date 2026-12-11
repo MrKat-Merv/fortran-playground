@@ -1,0 +1,10 @@
+! Insulated plate: heat can't escape, so it spreads until the plate is
+! one even temperature. Check out-insulated/heat.csv: total_heat stays put.
+&heat
+  nx = 200
+  ny = 200
+  steps = 20000
+  output_every = 500
+  boundary = 'insulated'
+  out_dir = 'out-insulated'
+/

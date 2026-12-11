@@ -1,0 +1,11 @@
+!> Precision kinds used everywhere in the project.
+!> Changing dp here changes the precision of the whole simulator.
+module kinds
+    use, intrinsic :: iso_fortran_env, only: real64, int64
+    implicit none
+    private
+    public :: dp, i8
+
+    integer, parameter :: dp = real64
+    integer, parameter :: i8 = int64
+end module kinds

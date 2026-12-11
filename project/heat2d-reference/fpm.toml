@@ -1,0 +1,17 @@
+# fpm (Fortran Package Manager) reads this file. It finds modules and
+# works out compile order by itself - no hand-written dependency list.
+#   fpm build
+#   fpm run -- config/default.nml
+#   fpm test
+#   fpm run --profile release -- config/default.nml
+name = "heat2d"
+version = "0.1.0"
+
+[build]
+auto-executables = true
+auto-tests = true
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
